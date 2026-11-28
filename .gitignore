@@ -1,0 +1,14 @@
+# .gitignore: lista de archivos que Git NO debe subir al repositorio.
+
+# el entorno virtual
+.venv/
+
+# archivos temporales que genera Python
+__pycache__/
+*.pyc
+
+# archivos temporales de pytest
+.pytest_cache/
+
+# archivos basura que crea macOS
+.DS_Store

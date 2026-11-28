@@ -1,0 +1,4 @@
+numpy>=1.24  # listas de números y álgebra lineal
+scipy>=1.10  # solver de referencia con matrices dispersas
+matplotlib>=3.7  # dibujar las figuras
+pytest>=7.0  # ejecutar las pruebas automáticas
