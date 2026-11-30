@@ -1,0 +1,14 @@
+CASO FISICO (N = 161)
+T(L) = 75.8578 C
+T maxima = 100.0000 C
+J(0) = 292.8914 W/m2
+J(L) = 2792.8914 W/m2
+Calor generado = 2500.0000 W/m2
+Defecto del balance = 5.998e-10
+N,h,Error_vs_referencia,p,Defecto_balance
+21,2.500000e-02,1.196051e-02,nan,7.9126e-11
+41,1.250000e-02,2.989022e-03,2.0005,1.7462e-10
+81,6.250000e-03,7.466717e-04,2.0011,3.6061e-10
+161,3.125000e-03,1.861170e-04,2.0043,5.9981e-10
+Dif. max Thomas-NumPy (caso A, N=161) = 7.786e-13
+Dif. max Thomas-SciPy (caso A, N=161) = 3.334e-13
